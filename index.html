@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Смирнова | Фотограф</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение шрифтов Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <a href="#hero">Anna Smirnova</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero__inner">
+                <h1 class="hero__title">Анна Смирнова</h1>
+                <p class="hero__subtitle">Фотограф, который видит эмоции</p>
+                <a href="#contact" class="btn">Обсудить съёмку</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about__inner">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p>Привет! Меня зовут Анна, я фотограф из Москвы. Моя страсть — ловить искренние моменты и превращать их в искусство. Работаю в жанрах портретной, семейной и репортажной съёмки. Для меня важно создать тёплую атмосферу, чтобы вы чувствовали себя естественно перед камерой.</p>
+                        <p>Более 5 лет опыта, сотни довольных клиентов и несколько выставок. Если вы хотите сохранить важные мгновения вашей жизни — я помогу.</p>
+                    </div>
+                    <div class="about__image">
+                        <!-- Заглушка изображения профиля, можно заменить на реальное фото -->
+                        <div class="image-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <h2 class="section-title">Портфолио</h2>
+                <div class="portfolio__grid">
+                    <div class="portfolio__item">
+                        <div class="portfolio__image placeholder-1"></div>
+                        <p class="portfolio__caption">Портретная съёмка</p>
+                    </div>
+                    <div class="portfolio__item">
+                        <div class="portfolio__image placeholder-2"></div>
+                        <p class="portfolio__caption">Семейная фотосессия</p>
+                    </div>
+                    <div class="portfolio__item">
+                        <div class="portfolio__image placeholder-3"></div>
+                        <p class="portfolio__caption">Свадебный репортаж</p>
+                    </div>
+                    <div class="portfolio__item">
+                        <div class="portfolio__image placeholder-4"></div>
+                        <p class="portfolio__caption">Love story</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Контакты</h2>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <p>📞 <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+                        <p>✉️ <a href="mailto:anna@photostory.ru">anna@photostory.ru</a></p>
+                        <p>📍 Москва, Россия</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">VK</a>
+                            <a href="#" class="social-link">Telegram</a>
+                        </div>
+                    </div>
+                    <form class="contact__form">
+                        <h3>Напишите мне</h3>
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Сообщение" rows="4" required></textarea>
+                        <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Анна Смирнова. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
